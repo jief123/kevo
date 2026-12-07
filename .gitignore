@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.tmp/
+# decider-judge server log and pid
+examples/decider-judge/serve.log
+examples/decider-judge/serve.pid
+# local experiments with modified templates (kit development) stay out of git
+builds/
+# your own scenario files; only the sample is tracked
+scenarios/*
+!scenarios/sample.json

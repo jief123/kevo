@@ -1,0 +1,30 @@
+{
+  "_note": "Run sizes and paths for tools/kevo_launch.py. 'defaults' apply to every run; --preset NAME adds presets.NAME on top; launcher options override both. candidates (M): regular candidates in total, first come first served across lineages. lineages: suggested first lineage count (OpenEvolve num_islands); max_lineages: its bound, at most 4 because a Workflow runs at most 4 agent calls at once. synthesis: whether the synthesis stage runs; synthesis_max: its candidates, not counted in M. eval_evidence: new verdicts before each evaluator optimize call (0 = never). All are fixed before the run starts.",
+  "defaults": {
+    "lineages": 2,
+    "max_lineages": 3,
+    "candidates": 12,
+    "synthesis": true,
+    "synthesis_max": 6,
+    "eval_evidence": 4
+  },
+  "presets": {
+    "sample": {
+      "lineages": 2,
+      "max_lineages": 3,
+      "candidates": 8,
+      "synthesis": true,
+      "synthesis_max": 2,
+      "eval_evidence": 4
+    }
+  },
+  "paths": {
+    "scenarios_root": "~/workspace/kiro-evolve-scenarios",
+    "python": "{KIT}/.venv/bin/python",
+    "run_parent": "~/workspace/kiro-evolve-work",
+    "hidden_parent": "~/workspace/kiro-evolve-verify",
+    "reports_parent": "~/workspace/kiro-evolve-reports",
+    "kit_tools": "{KIT}/tools"
+  },
+  "_paths_note": "{KIT} is this repository, ~ is the home directory; each path can be overridden with an environment variable (KEVO_SCENARIOS_ROOT, KEVO_PYTHON, KEVO_RUN_PARENT, KEVO_HIDDEN_PARENT, KEVO_REPORTS_PARENT, KEVO_KIT_TOOLS). Kiro Crew runs a Workflow agent only in a working directory under ~/workspace(s) or ~/workplace(s), so keep the three run parents there."
+}

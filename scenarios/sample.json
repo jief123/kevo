@@ -1,0 +1,21 @@
+{
+  "_note": "Sample scenario (curve fitting), see SCENARIO.md. The scenario directory is examples/sample-scenario in this repository; its data/ and hidden/ files were written by its prepare_data.py and are included. Free, deterministic, about 1 s per evaluation.",
+  "scenario_dir": "{KIT}/examples/sample-scenario",
+  "program_dir": "program",
+  "editable": [
+    "predict.py"
+  ],
+  "task": "You improve predict(x) in predict.py of the program directory, which returns a float y for a float x in [-2, 2]. The evaluator calls predict on every x of a point set and scores combined_score = 1 / (1 + RMSE) against the measured y (higher is better; the initial straight line scores 0.4107 on the public points). Points come from one smooth curve with a little measurement noise. Rules: only edit the code between EVOLVE-BLOCK-START and EVOLVE-BLOCK-END; keep the function name predict; standard library only (math is imported above the block); no files, no network, no processes. predict is called in its own process with a 10 s limit for the whole point set; a crash, a time-out or a non-finite value scores 0. Evaluations are run by the evaluator agent, not by you: do not run the evaluator or the program to measure a score.",
+  "public_files": "evaluator.py data/train.json",
+  "forbidden": "check_hidden.py hidden prepare_data.py",
+  "env_exports": "",
+  "eval_desc": "evaluator.py <program directory> (prints one JSON object with combined_score, rmse and validity; a failure also prints one '[eval] candidate failed' line on stderr) and data/train.json (40 public points [x, y])",
+  "verify_cmd": "{PYTHON} check_hidden.py program CAND",
+  "verify_desc": "It prints one JSON object. Report baseline_hidden = baseline, cand_hidden = candidate, cand_ok = candidate_valid. It takes about 2 s.",
+  "verify_env": "",
+  "evaluator_hint": "the public set has only 40 points, so a program can fit them closely and still lose on other x values; possible changes are a held-out part of data/train.json or reporting the error on each half of the x range",
+  "proposer_guidance": "The public points are few, so a program can fit them closely and still lose on other x values; prefer models whose shape you can justify from the data over lookups of the public points.",
+  "final_cmd": "",
+  "final_desc": "",
+  "rise_margin": 0.002
+}

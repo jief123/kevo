@@ -1,0 +1,16 @@
+[
+  {"question": "Which city hosts the headquarters of the United Nations?", "reference": "New York City", "candidate": "NYC", "label": 1},
+  {"question": "In what year was the World Wide Web proposal written?", "reference": "1989", "candidate": "nineteen eighty-nine", "label": 1},
+  {"question": "Who was the 44th president of the United States?", "reference": "Barack Obama", "candidate": "Obama", "label": 1},
+  {"question": "Who directed Jaws?", "reference": "Steven Spielberg", "candidate": "The director was Steven Spielberg.", "label": 1},
+  {"question": "What is the population of the town?", "reference": "3,000,000", "candidate": "about 3 million", "label": 1},
+  {"question": "When did the composer live?", "reference": "the 19th century", "candidate": "the 1800s", "label": 1},
+  {"question": "Are Mozart and Beethoven of the same nationality?", "reference": "no", "candidate": "No, Mozart was Austrian and Beethoven was German.", "label": 1},
+  {"question": "What is the capital of France?", "reference": "Paris", "candidate": "London", "label": 0},
+  {"question": "In what year did the band form?", "reference": "1990", "candidate": "1991", "label": 0},
+  {"question": "Who wrote Hamlet?", "reference": "William Shakespeare", "candidate": "Christopher Marlowe", "label": 0},
+  {"question": "Which president signed the Clean Air Act Amendments of 1990?", "reference": "George H. W. Bush", "candidate": "George W. Bush", "label": 0},
+  {"question": "Which company released the album?", "reference": "Apple Records", "candidate": "Apple Inc.", "label": 0},
+  {"question": "Are both films from the same country?", "reference": "yes", "candidate": "no", "label": 0},
+  {"question": "Who discovered radium?", "reference": "Marie and Pierre Curie", "candidate": "Marie Curie", "label": 0}
+]
