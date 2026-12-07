@@ -124,6 +124,24 @@ are free and deterministic. Each champion was rescored outside the Workflow with
 original check and gave the same numbers. Hidden scores take part in acceptance, so they read high;
 the fresh-set score of the last delivery-eta run was 0.985.
 
+### What a run looks like
+
+The screenshots below are from the last delivery-eta run (`deta-v720-r5`). The user sends one message
+in a Kiro Crew session; the session starts the Workflow and, about 46 minutes later, hands back the
+champion, the result of each check, and these two pages.
+
+**Evolution map** (`evolution.html`): one column per lineage, one card per candidate with its mode,
+hidden score, public score and what it changed. This run opened L1 (parser) and L2 (estimator); after the
+first batch the manager opened L3 from c1b to replace L1, and closed L1 at its next decision. Four refine candidates in L2 raised the hidden
+score from 0.9491 to 0.9842. Both candidates of the synthesis lineage S tied with the champion.
+
+![Evolution map](docs/images/evolution-map.png)
+
+**Run report** (`report.html`, Chinese and English): the overview names the champion, where the gain came
+from and which work did not help; below it, every stage of the run with its time and outcome.
+
+![Run report](docs/images/report-en.png)
+
 ## Where things are
 
 | You want to see | Where |
