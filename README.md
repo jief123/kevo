@@ -128,7 +128,15 @@ the fresh-set score of the last delivery-eta run was 0.985.
 
 The screenshots below are from the last delivery-eta run (`deta-v720-r5`). The user sends one message
 in a Kiro Crew session; the session starts the Workflow and, about 46 minutes later, hands back the
-champion, the result of each check, and these two pages.
+champion, the result of each check, and the evolution map and report below.
+
+**While it runs** (the Kiro Crew Workflow page, Chinese UI): each row is one agent call, in the order it
+started, with its duration on the right. A candidate goes through propose, score (public evaluation),
+verify (hidden check) and record; manage is a lineage manager decision. Two lineages run at once, so the
+calls of c1a and c1b interleave. A proposal usually takes minutes; scoring, verifying and recording take
+tens of seconds each.
+
+![Workflow running](docs/images/workflow-run.png)
 
 **Evolution map** (`evolution.html`): one column per lineage, one card per candidate with its mode,
 hidden score, public score and what it changed. This run opened L1 (parser) and L2 (estimator); after the
